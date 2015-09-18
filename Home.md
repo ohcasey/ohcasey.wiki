@@ -9,3 +9,7 @@ http://f002.ohcasey.ru/ - https://app.asana.com/0/search/36759732142367/48127081
 http://f003.ohcasey.ru/ - https://app.asana.com/0/36756472692974/47294675208038
 Safari через сервер
 
+http://f004.ohcasey.ru/ - интеграция со СДЭК
+
+http://f005.phcasey.ru/ - векторные картинки в шапке
+
