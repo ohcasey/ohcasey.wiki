@@ -10,7 +10,7 @@ Safari через сервер
 
 http://f004.ohcasey.ru - интеграция со СДЭК
 
-http://f005.phcasey.ru - Димина тестовая
+http://f005.phcasey.ru - Тест текущих тасков из асаны (Дима)
 
 http://f006.ohcasey.ru - свободна
 
