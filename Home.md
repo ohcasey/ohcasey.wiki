@@ -6,7 +6,7 @@ http://f001.ohcasey.ru - https://app.asana.com/0/search/36759732142367/478519907
 http://f002.ohcasey.ru - https://app.asana.com/0/36756472692974/54909567336514 - ветка asana (там сроки СДЭК)
 
 http://f003.ohcasey.ru - https://app.asana.com/0/36756472692974/47294675208038
-Safari через сервер
+новый порядок полей в корзине
 
 http://f004.ohcasey.ru - интеграция со СДЭК
 
