@@ -8,7 +8,7 @@ http://f002.ohcasey.ru - https://app.asana.com/0/36756472692974/54909567336514 -
 http://f003.ohcasey.ru - https://app.asana.com/0/36756472692974/47294675208038
 новый порядок полей в корзине
 
-http://f004.ohcasey.ru - svg иконки в шапке
+http://f004.ohcasey.ru - отлавливаем баг робокассы, что не приходит email. цена 1 руб
 
 http://f005.phcasey.ru - Тест текущих тасков из асаны (Дима)
 
