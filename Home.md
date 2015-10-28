@@ -12,7 +12,7 @@ http://f004.ohcasey.ru - отлавливаем баг робокассы, чт�
 
 http://f005.phcasey.ru - Тест текущих тасков из асаны (Дима)
 
-http://f006.ohcasey.ru - hotfix_hide_robo
+http://f006.ohcasey.ru - порядок фонов в json не важен
 
 http://f007.ohcasey.ru - для Никиты под добавление контента руками
 
