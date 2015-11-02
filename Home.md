@@ -1,7 +1,7 @@
 Тестовые сервера:
 
 http://f001.ohcasey.ru - https://app.asana.com/0/search/36759732142367/47851990792617
-- фикс маски для iphone6
+- svg в шапке
 
 http://f002.ohcasey.ru - https://app.asana.com/0/36756472692974/54909567336514 - калькулятор
 
