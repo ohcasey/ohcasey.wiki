@@ -10,7 +10,7 @@ http://f003.ohcasey.ru - https://app.asana.com/0/36756472692974/47294675208038
 
 http://f004.ohcasey.ru - отлавливаем баг робокассы, что не приходит email. цена 1 руб
 
-http://f005.phcasey.ru - Тест текущих тасков из асаны (Дима)
+http://f005.phcasey.ru - ветка select_color - варианты смайликов и фонов
 
 http://f006.ohcasey.ru - порядок фонов в json не важен
 
