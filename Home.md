@@ -5,7 +5,7 @@ http://f001.ohcasey.ru - https://app.asana.com/0/36756714247924/71442642433431 -
 http://f002.ohcasey.ru - https://app.asana.com/0/36756472692974/54909567336514 - калькулятор
 
 http://f003.ohcasey.ru - https://app.asana.com/0/36756472692974/47294675208038
-новый порядок полей в корзине
+ - https://app.asana.com/0/36756472692974/73239577938603
 
 http://f004.ohcasey.ru - отлавливаем баг робокассы, что не приходит email. цена 1 руб
 
