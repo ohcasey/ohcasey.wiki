@@ -8,7 +8,7 @@ http://f003.ohcasey.ru - очищен
 
 http://f004.ohcasey.ru - очищен
 
-http://f005.phcasey.ru - ветка select_color - варианты смайликов и фонов
+http://f005.phcasey.ru - очищен
 
 http://f006.ohcasey.ru - очищен
 
