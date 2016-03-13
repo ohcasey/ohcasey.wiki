@@ -1,18 +1,17 @@
 Тестовые сервера:
 
-http://f001.ohcasey.ru - https://app.asana.com/0/36756714247924/71442642433431 - надпись на чехле всегда поверх смайлов
+http://f001.ohcasey.ru - очищен
 
-http://f002.ohcasey.ru - розовый айфон и отлов багов
+http://f002.ohcasey.ru - очищен
 
-http://f003.ohcasey.ru - https://app.asana.com/0/36756472692974/47294675208038
- - https://app.asana.com/0/36756472692974/73239577938603 - пошаговый скрол в корзине, чтобы были видны способы оплаты
+http://f003.ohcasey.ru - очищен
 
-http://f004.ohcasey.ru - отлавливаем баг робокассы, что не приходит email. цена 1 руб
+http://f004.ohcasey.ru - очищен
 
 http://f005.phcasey.ru - ветка select_color - варианты смайликов и фонов
 
-http://f006.ohcasey.ru - порядок фонов в json не важен
+http://f006.ohcasey.ru - очищен
 
 http://f007.ohcasey.ru - для Никиты под добавление контента руками
 
-http://f008.ohcasey.ru - создание админки для добавления контента Сергеем
+http://f008.ohcasey.ru - очищен
